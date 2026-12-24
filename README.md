@@ -2,6 +2,10 @@
 
 Aplicación Android para clientes de Fortuna, desarrollada con Kotlin y Jetpack Compose.
 
+## Mi participación
+
+Mi trabajo en este proyecto se enfocó principalmente en el desarrollo frontend: construir y ajustar pantallas y navegación con Jetpack Compose, además de integrar la aplicación con el backend mediante sus APIs usando Retrofit, OkHttp y Gson.
+
 ## Tecnologías
 
 - Kotlin y Android Gradle Plugin
