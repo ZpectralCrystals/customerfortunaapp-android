@@ -1,0 +1,60 @@
+# --- Android Studio y Gradle ---
+*.iml
+.gradle
+/local.properties
+/.idea/
+# Si quieres compartir la configuración de diccionarios o inspecciones de código con tu equipo, 
+# podrías permitir archivos específicos, pero por seguridad, ignorar la carpeta completa es lo estándar.
+
+/build
+/*/build
+/captures
+.externalNativeBuild
+.cxx
+
+# --- Archivos de Compilación y Logs ---
+*.log
+*.pyc
+/network/build/
+# (Añadido específicamente por el error que viste en tu terminal)
+
+# --- Archivos de Kotlin / Java ---
+*.class
+/bin
+/gen
+
+# --- Compilados de la App y Bundles ---
+*.apk
+*.ap_
+*.aab
+*.dex
+/app/build
+/app/release
+
+# --- Configuración de Dispositivos y Herramientas ---
+.idea/assetWizardSettings.xml
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/studiobot.xml
+.idea/deviceManager.xml
+.idea/deploymentTargetSelector.xml
+
+# --- Archivos de Sistema Operativo ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Seguridad y Claves (CRÍTICO) ---
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+# google-services.json # Descomenta solo si el repo es público.deliverables/
+deliverables/
+
+# Local credentials and environment configuration
+/app/google-services.json
+/Password/
+/Password.rar
